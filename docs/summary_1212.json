@@ -1,0 +1,157 @@
+{
+  "L0_m": 0.4937,
+  "alpha_cu_ref_ppm": 16.5,
+  "cold_calibration": {
+    "n_plateaus": 7,
+    "gap_range_mm": [
+      0.9,
+      1.5
+    ],
+    "A_fF_mm": 2324.620581636496,
+    "d_off_mm": 0.45814434545386573,
+    "C_stray_fF": 11391.397900870275,
+    "r2": 0.9755367864532992,
+    "rmse_fF": 27.633951319764645,
+    "sens_1p0mm_fF_um": 1.0933294401884603,
+    "sens_1p4mm_fF_um": 0.6732760757015737,
+    "plateaus": [
+      {
+        "gap_mm": 0.9,
+        "idx_start": 59,
+        "idx_end": 69,
+        "t_start_s": 2.01,
+        "t_end_s": 11.04,
+        "n_pts": 10,
+        "cnet_med_fF": 13100.095000000007,
+        "cnet_std_fF": 1.2024994802518079
+      },
+      {
+        "gap_mm": 1.0,
+        "idx_start": 114,
+        "idx_end": 128,
+        "t_start_s": 57.16,
+        "t_end_s": 70.19,
+        "n_pts": 14,
+        "cnet_med_fF": 12982.79,
+        "cnet_std_fF": 7.014854828527766
+      },
+      {
+        "gap_mm": 1.1,
+        "idx_start": 150,
+        "idx_end": 170,
+        "t_start_s": 93.25,
+        "t_end_s": 112.31,
+        "n_pts": 20,
+        "cnet_med_fF": 12920.575,
+        "cnet_std_fF": 3.6302138711091256
+      },
+      {
+        "gap_mm": 1.2,
+        "idx_start": 220,
+        "idx_end": 235,
+        "t_start_s": 163.43,
+        "t_end_s": 177.46,
+        "n_pts": 15,
+        "cnet_med_fF": 12743.130000000001,
+        "cnet_std_fF": 14.80554049446852
+      },
+      {
+        "gap_mm": 1.3,
+        "idx_start": 291,
+        "idx_end": 312,
+        "t_start_s": 234.6,
+        "t_end_s": 254.65,
+        "n_pts": 21,
+        "cnet_med_fF": 12712.939999999997,
+        "cnet_std_fF": 2.4418199784703325
+      },
+      {
+        "gap_mm": 1.4,
+        "idx_start": 372,
+        "idx_end": 398,
+        "t_start_s": 315.82,
+        "t_end_s": 340.88,
+        "n_pts": 26,
+        "cnet_med_fF": 12676.939999999999,
+        "cnet_std_fF": 10.560566961875153
+      },
+      {
+        "gap_mm": 1.5,
+        "idx_start": 459,
+        "idx_end": 474,
+        "t_start_s": 403.03,
+        "t_end_s": 417.06,
+        "n_pts": 15,
+        "cnet_med_fF": 12563.42,
+        "cnet_std_fF": 5.337109663062398
+      }
+    ]
+  },
+  "heating": {
+    "raw_file": "20261212_150558_measure_raw.csv",
+    "total_raw_pts": 638,
+    "ocr_valid_pts": 638,
+    "ch1_drift_fF": 0.2599999999972624,
+    "n_pts": 522,
+    "alpha_ppm": 11.155962496211508,
+    "se_ppm": 0.12409286720826486,
+    "r2": 0.9395491522275207,
+    "rmse_um": 27.5645575956567,
+    "dC_span_fF": 142.62000000001535,
+    "dL_span_um": 326.0603872672356,
+    "T_start_C": 20.0,
+    "T_end_C": 85.4
+  },
+  "cooling": {
+    "raw_file": "20261212_152020_measure_raw.csv",
+    "total_raw_pts": 521,
+    "ocr_valid_pts": 521,
+    "ch1_drift_fF": -1.2200000000035516,
+    "n_pts": 481,
+    "alpha_ppm": 21.753616714653358,
+    "se_ppm": 0.21461561148046646,
+    "r2": 0.9554543666041093,
+    "rmse_um": 22.276792603600605,
+    "dC_span_fF": -186.2899999999936,
+    "dL_span_um": -342.27098114549824,
+    "T_start_C": 80.3,
+    "T_end_C": 47.5
+  },
+  "total_clean_pts": 1003,
+  "symmetric_mean_alpha_ppm": 16.45478960543243,
+  "rel_err_vs_cu_pct": -0.2740023913185988,
+  "robustness_windows": [
+    {
+      "label": "20.0–85.4 °C + 80.0–50.0 °C (保守估算区间)",
+      "heat_alpha_ppm": 11.155962496211508,
+      "cool_alpha_ppm": 20.581047721354754,
+      "mean_alpha_ppm": 15.86850510878313,
+      "rel_err_pct": -3.827241764950722,
+      "total_pts": 949
+    },
+    {
+      "label": "18.0–85.4 °C + 80.3–47.5 °C (扩大稳定区间)",
+      "heat_alpha_ppm": 10.910672769834822,
+      "cool_alpha_ppm": 21.753616714653358,
+      "mean_alpha_ppm": 16.33214474224409,
+      "rel_err_pct": -1.017304592460062,
+      "total_pts": 1020
+    },
+    {
+      "label": "15.0–85.4 °C + 80.3–47.5 °C (全干净区间)",
+      "heat_alpha_ppm": 10.555897016213551,
+      "cool_alpha_ppm": 21.753616714653358,
+      "mean_alpha_ppm": 16.154756865433455,
+      "rel_err_pct": -2.0923826337366336,
+      "total_pts": 1055
+    },
+    {
+      "label": "20.0–85.4 °C + 80.3–47.5 °C (主推荐区间)",
+      "heat_alpha_ppm": 11.155962496211508,
+      "cool_alpha_ppm": 21.753616714653358,
+      "mean_alpha_ppm": 16.45478960543243,
+      "rel_err_pct": -0.2740023913185988,
+      "total_pts": 1003
+    }
+  ]
+}
